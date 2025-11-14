@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sol Solar Solutions – Premium Home Solar in Southern California</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lock in lower power bills with Sol Solar Solutions. Premium residential solar design & installation for Southern California homeowners." />
+  <style>
+    :root {
+      --bg: #050816;
+      --bg-alt: #0b1020;
+      --accent: #f4b000;
+      --accent-soft: #ffe7a6;
+      --text: #f9fafb;
+      --muted: #9ca3af;
+      --card: #111827;
+      --danger: #ef4444;
+      --success: #22c55e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #111827 0, #020617 55%, #000 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 0 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #facc15, #f97316 55%, #1e293b 100%);
+      box-shadow: 0 0 18px rgba(250, 204, 21, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: #020617;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-text span:first-child {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .brand-text span:last-child {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .header-cta a {
+      padding: 0.4rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: rgba(15, 23, 42, 0.7);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .pill-green {
+      border-color: rgba(34, 197, 94, 0.6) !important;
+      box-shadow: 0 0 12px rgba(34, 197, 94, 0.35);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.5fr);
+      gap: 2.5rem;
+      align-items: center;
+      padding: 1.5rem 0 2.5rem;
+    }
+
+    @media (max-width: 860px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .header-cta {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+
+    .hero-eyebrow {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      color: var(--accent-soft);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title span.highlight {
+      background: linear-gradient(to right, #fde047, #f97316, #f97316, #facc15);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: var(--muted);
+      max-width: 35rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: radial-gradient(circle at top, rgba(15, 23, 42, 0.8), rgba(2, 6, 23, 0.9));
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: #e5e7eb;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.9);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 0.85rem 1.6rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(to right, #f97316, #facc15);
+      color: #111827;
+      box-shadow: 0 18px 40px rgba(248, 197, 75, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px) scale(1.01);
+      box-shadow: 0 24px 65px rgba(248, 197, 75, 0.55);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      color: #e5e7eb;
+    }
+
+    .btn-outline:hover {
+      background: rgba(15, 23, 42, 0.8);
+      transform: translateY(-1px);
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hero-note strong {
+      color: var(--accent-soft);
+    }
+
+    .hero-right {
+      background: radial-gradient(circle at top, rgba(250, 204, 21, 0.05), rgba(15, 23, 42, 0.9));
+      border-radius: 1.25rem;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: 0 24px 80px rgba(15, 23, 42, 0.9);
+      padding: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-right::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at 10% 0, rgba(250, 204, 21, 0.12), transparent 60%),
+                  radial-gradient(circle at 90% 0, rgba(59, 130, 246, 0.12), transparent 60%);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-right-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .card-subtitle {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.75rem;
+      font-size: 0.88rem;
+    }
+
+    .stat-label {
+      color: var(--muted);
+    }
+
+    .stat-value {
+      font-weight: 600;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.78rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.12);
+      color: #bbf7d0;
+      border: 1px solid rgba(34, 197, 94, 0.4);
+    }
+
+    .divider {
+      height: 1px;
+      border-radius: 999px;
+      background: linear-gradient(to right, transparent, rgba(148, 163, 184, 0.5), transparent);
+      margin: 1rem 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 480px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .grid-item {
+      padding: 0.6rem 0.7rem;
+      border-radius: 0.75rem;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.8));
+      border: 1px solid rgba(31, 41, 55, 0.9);
+    }
+
+    .grid-item strong {
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+
+    .mini-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.72rem;
+      padding: 0.15rem 0.45rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      margin-bottom: 0.25rem;
+      color: var(--muted);
+    }
+
+    .section {
+      margin-top: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 1.25rem;
+      background: linear-gradient(to bottom right, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.96));
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      box-shadow: 0 16px 50px rgba(15, 23, 42, 0.8);
+    }
+
+    .section h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .section p.lead {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 800px) {
+      .benefits {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .benefit-card {
+      padding: 0.9rem;
+      border-radius: 0.9rem;
+      background: radial-gradient(circle at top left, rgba(250, 204, 21, 0.08), rgba(15, 23, 42, 0.95));
+      border: 1px solid rgba(55, 65, 81, 0.95);
+      font-size: 0.85rem;
+    }
+
+    .benefit-card h3 {
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .benefit-tag {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent-soft);
+      margin-bottom: 0.25rem;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 0.75rem;
+      font-size: 0.82rem;
+    }
+
+    @media (max-width: 800px) {
+      .steps {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .step {
+      padding: 0.8rem;
+      border-radius: 0.9rem;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9));
+      border: 1px solid rgba(55, 65, 81, 0.95);
+    }
+
+    .step-number {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent-soft);
+      margin-bottom: 0.1rem;
+    }
+
+    .step-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    footer {
+      padding: 1.5rem 0 0.5rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-top: 1px solid rgba(31, 41, 55, 0.9);
+      margin-top: 2rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .footer-links a {
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-decoration-color: rgba(148, 163, 184, 0.7);
+    }
+
+    .whatsapp-floating {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 50;
+    }
+
+    .whatsapp-floating a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      padding: 0.7rem 1rem;
+      border-radius: 999px;
+      background: #22c55e;
+      color: #052e16;
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: 0 18px 45px rgba(22, 163, 74, 0.6);
+    }
+
+    .whatsapp-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: #bbf7d0;
+      box-shadow: 0 0 10px rgba(190, 242, 100, 0.9);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <div class="brand-logo">☀</div>
+        <div class="brand-text">
+          <span>Sol Solar Solutions</span>
+          <span>Premium Residential & Commercial Solar</span>
+        </div>
+      </div>
+      <div class="header-cta">
+        <a href="tel:+19495915731">
+          📞 Call: (949) 591-5731
+        </a>
+        <a href="https://calendly.com/salvadorcastillo2020/30m" class="pill-green" target="_blank" rel="noopener">
+          ⚡ Book a Free Solar Call
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- LEFT: HERO COPY -->
+      <section>
+        <div class="hero-eyebrow">Southern California Homeowners</div>
+        <h1 class="hero-title">
+          Turn your roof into a <span class="highlight">cash-flow power plant.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Lock in lower power bills with a custom-built solar system designed for your home, lifestyle,
+          and future. No pushy sales. Just clear numbers and a straight path to savings.
+        </p>
+
+        <div class="hero-badges">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            $0 down options available
+          </div>
+          <div class="badge">
+            ✅ 25-year equipment warranties
+          </div>
+          <div class="badge">
+            💼 Owner: Salvador Castillo – Sol Solar Solutions LLC
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://calendly.com/salvadorcastillo2020/30m" class="btn btn-primary" target="_blank" rel="noopener">
+            ⚡ Get Your Free Solar Savings Call
+          </a>
+          <a href="https://wa.me/19495915731?text=Hi%20Salvador%2C%20I%27m%20interested%20in%20solar%20for%20my%20home." class="btn btn-outline" target="_blank" rel="noopener">
+            💬 Chat on WhatsApp
+          </a>
+        </div>
+
+        <p class="hero-note">
+          <strong>Ideal for:</strong> Homes with high electric bills, families planning to stay 3+ years,
+          and owners who want a premium, worry-free solar experience.
+        </p>
+      </section>
+
+      <!-- RIGHT: “QUICK ESTIMATE” STYLE CARD -->
+      <aside class="hero-right">
+        <div class="hero-right-inner">
+          <div class="card-title">Solar Snapshot: Your Potential Savings</div>
+          <div class="card-subtitle">
+            These are sample numbers. On your call we’ll run live savings based on your actual bill.
+          </div>
+
+          <div class="stat-row">
+            <span class="stat-label">Average SoCal power bill:</span>
+            <span class="stat-value">$280 / month</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Typical solar payment:</span>
+            <span class="stat-value">$185 / month</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Estimated month-one savings:</span>
+            <span class="stat-value stat-pill">Save ≈ $95 / month</span>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="grid">
+            <div class="grid-item">
+              <span class="mini-tag">Included</span>
+              <strong>Premium equipment</strong>
+              High-efficiency panels + smart inverters sized for your usage, not a cookie-cutter package.
+            </div>
+            <div class="grid-item">
+              <span class="mini-tag">Protection</span>
+              <strong>Roof & system warranty</strong>
+              25-year coverage on panels, inverters and production with top-tier install partners.
+            </div>
+            <div class="grid-item">
+              <span class="mini-tag">Cashflow</span>
+              <strong>Tax credit strategies</strong>
+              We’ll walk you through the federal incentive and how it can work with your situation.
+            </div>
+            <div class="grid-item">
+              <span class="mini-tag">Service</span>
+              <strong>One point of contact</strong>
+              You deal directly with Salvador from proposal to install – no call-center runaround.
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- BENEFITS / WHY SECTION -->
+    <section class="section">
+      <h2>Why homeowners choose Sol Solar Solutions</h2>
+      <p class="lead">
+        You’re not just buying panels. You’re buying a long-term energy partner who treats your home like an investment,
+        not a transaction.
+      </p>
+
+      <div class="benefits">
+        <div class="benefit-card">
+          <div class="benefit-tag">No-Pressure Conversation</div>
+          <h3>Real numbers. Real options.</h3>
+          <p>
+            We start with your bill, your roof, and your plans. If solar doesn’t make sense, we’ll tell you.
+            If it does, you’ll see exactly how it pencils out in black and white.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-tag">Premium Experience</div>
+          <h3>Luxury-level install partners</h3>
+          <p>
+            We work with carefully vetted installers who treat your property like a high-end build:
+            clean conduit runs, smart layout, and attention to detail you can show off with pride.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-tag">Future-Ready</div>
+          <h3>EV, batteries & upgrades</h3>
+          <p>
+            Planning an EV, hot tub, or future addition? We’ll design for today’s savings and tomorrow’s lifestyle,
+            so you’re not stuck under-powered in three years.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section">
+      <h2>How the process works</h2>
+      <p class="lead">
+        Simple, transparent, and built for busy homeowners who want the benefits of solar without the headache.
+      </p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">Step 1</div>
+          <div class="step-title">Quick discovery call</div>
+          <p>
+            You share a recent power bill and a few details about your home. We’ll confirm if solar even makes sense
+            before going deeper.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">Step 2</div>
+          <div class="step-title">Custom solar design</div>
+          <p>
+            We build a tailored design with projected production, savings, and incentives. You see side-by-side numbers:
+            keep your bill vs go solar.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">Step 3</div>
+          <div class="step-title">White-glove installation</div>
+          <p>
+            Once approved, our install partners handle engineering, permits, installation and inspection.
+            You stay informed at every milestone.
+          </p>
+        </div>
+      </div>
+
+      <div style="margin-top: 1.25rem; display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+        <a href="https://calendly.com/salvadorcastillo2020/30m" class="btn btn-primary" target="_blank" rel="noopener">
+          📅 Schedule your free solar consultation
+        </a>
+        <span style="font-size:0.78rem; color:var(--muted);">
+          No obligation • Just a conversation about your home, bill, and options.
+        </span>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        © <span id="year"></span> Sol Solar Solutions LLC. All rights reserved.
+      </div>
+      <div class="footer-links">
+        <a href="tel:+19495915731">Call: (949) 591-5731</a>
+        <a href="mailto:solsolarsolutions@icloud.com">Email: solsolarsolutions@icloud.com</a>
+        <a href="https://wa.me/19495915731?text=Hi%20Salvador%2C%20I%27m%20interested%20in%20solar%20for%20my%20home." target="_blank" rel="noopener">
+          WhatsApp Chat
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating WhatsApp button -->
+  <div class="whatsapp-floating">
+    <a href="https://wa.me/19495915731?text=Hi%20Salvador%2C%20I%27m%20interested%20in%20solar%20for%20my%20home." target="_blank" rel="noopener">
+      <span class="whatsapp-dot"></span> Chat with Salvador
+    </a>
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
